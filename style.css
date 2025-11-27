@@ -1,0 +1,66 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  background-image: url(./adrien-olichon-RCAhiGJsUUE-unsplash.jpg);
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px;
+  border-bottom: white 2px solid;
+}
+#nav-logo {
+  width: 150px;
+}
+#nav-bar {
+  color: white;
+  list-style: none;
+  display: flex;
+  gap: 30px;
+
+  margin-right: 100px;
+}
+#nav-bar a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  &:hover {
+    color: rgb(2, 2, 14);
+    transition: all 0.2s;
+  }
+}
+#hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 100px;
+}
+#hero-info {
+  color: white;
+}
+#hero-pic {
+  border: 3px solid white;
+  width: 25%;
+  border-radius: 50%;
+  height: 25%;
+}
+.btn-github {
+  color: white;
+  font-size: 30px;
+  padding: 5px 20px;
+  &:hover {
+    background-color: white;
+    color: black;
+  }
+}
+.btn-contact-me {
+  color: white;
+  font-size: 30px;
+  padding: 5px 20px;
+  &:hover {
+    background-color: white;
+    color: black;
+  }
+}
